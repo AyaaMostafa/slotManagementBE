@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>SlotManagement</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SlotManagement.Application.Contracts\SlotManagement.Application.Contracts.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.2">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Volo.Abp.Account.HttpApi" Version="10.1.1" />
+    <PackageReference Include="Volo.Abp.Identity.HttpApi" Version="10.1.1" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.HttpApi" Version="10.1.1" />
+    <PackageReference Include="Volo.Abp.TenantManagement.HttpApi" Version="10.1.1" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.HttpApi" Version="10.1.1" />
+    <PackageReference Include="Volo.Abp.SettingManagement.HttpApi" Version="10.1.1" />
+  </ItemGroup>
+
+</Project>
